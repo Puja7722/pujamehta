@@ -15,7 +15,7 @@ I have hands-on knowledge of **Manual Testing, API Testing, Playwright Automatio
 | ------------------------ | ------------------------------------------------------- |
 | 🧪 Manual Testing        | Functional, Regression, Smoke, Sanity, Negative Testing |
 | 🔌 API Testing           | Postman, REST API, HTTP Methods, Status Codes           |
-| 🤖 Automation            | Playwright, TypeScript                                  |
+| 🤖 Automation            | Playwright, JavaScript                                 |
 | 🗄️ Database             | SQL                                                     |
 | 🔧 Tools                 | Git, GitHub, VS Code, Postman                           |
 | 📋 Testing Techniques    | BVA, Equivalence Partitioning, Test Case Design         |
