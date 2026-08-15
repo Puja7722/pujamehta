@@ -106,11 +106,9 @@ CI/CD & DevOps       ██████████
 
 📍 **Hyderabad, Telangana, India**
 
-💼 **LinkedIn:** Add your LinkedIn profile URL
+💼 **LinkedIn:** https://www.linkedin.com/in/pujakumari77/
 
-📧 **Email:** Add your professional email
-
-🐙 **GitHub:** You're already here!
+📧 **Email:** pujamehta9661@gmail.com
 
 ---
 
